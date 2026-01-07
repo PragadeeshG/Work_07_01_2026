@@ -1,0 +1,16 @@
+create table if not exists records_management_prod_readiness(
+prod_readiness_id bigint not null,
+application_name varchar(255) null,
+go_live_window varchar(255) null,
+change_request_id varchar(255) null,
+security_hardening_status varchar(255) null,
+capacity_planning_status varchar(255) null,
+disaster_recovery_status varchar(255) null,
+compliance_certification varchar(255) null,
+final_signoff_by varchar(255) null,
+final_signoff_String varchar(255) null,
+release_version varchar(255) null,
+monitoring_enabled varchar(255) null,
+post_go_live_support_owner varchar(255) null,
+support_handover_string varchar(255) null,
+constraint records_management_prod_readiness_pk primary key(prod_readiness_id));

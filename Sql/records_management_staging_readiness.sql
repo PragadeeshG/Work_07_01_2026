@@ -1,0 +1,15 @@
+create table if not exists records_management_staging_readiness(
+staging_readiness_id bigint not null,
+application_name varchar(255) null,
+environment_name varchar(255) null,
+readiness_checklist_version varchar(255) null,
+security_validation_Status varchar(255) null,
+performance_benchmark_status varchar(255) null,
+data_migration_status varchar(255) null,
+user_acceptance_status varchar(255) null,
+integration_health_status varchar(255) null,
+backup_verification_status varchar(255) null,
+rollback_plan_available varchar(255) null,
+validated_by varchar(255) null,
+remarks varchar(255) null,
+constraint records_management_staging_readiness_pk primary key(staging_readiness_id));
